@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волейбольный клуб "СПАРТАК"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="#home" class="logo">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                СПАРТАК
+            </a>
+            <nav class="nav" id="nav">
+                <ul>
+                    <li><a href="#home" class="active">Главная</a></li>
+                    <li><a href="#schedule">Расписание</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======== ГЛАВНАЯ (только баннер) ======== -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Волейбольный клуб <span>«СПАРТАК»</span></h1>
+                <p>Тренируйся с лучшими, играй в команде единомышленников, достигай новых высот!</p>
+                <div class="hero-buttons">
+                    <a href="#contacts" class="btn">Записаться на тренировку</a>
+                    <a href="#schedule" class="btn btn-outline">Расписание</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <svg viewBox="0 0 400 400" fill="none">
+                    <circle cx="200" cy="200" r="160" stroke="#FF6B35" stroke-width="3" opacity="0.3"/>
+                    <circle cx="200" cy="200" r="120" stroke="#FF6B35" stroke-width="2" opacity="0.2"/>
+                    <circle cx="200" cy="200" r="80" fill="#FF6B35" opacity="0.1"/>
+                    <path d="M200 80 L200 320 M80 200 L320 200" stroke="#FF6B35" stroke-width="2" opacity="0.4"/>
+                    <circle cx="200" cy="200" r="25" fill="#FF6B35"/>
+                    <text x="200" y="360" text-anchor="middle" fill="#FF6B35" font-size="18" font-weight="bold" font-family="Arial">ВОЛЕЙБОЛ</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== РАСПИСАНИЕ (таблица + цены) ======== -->
+    <section id="schedule" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Расписание тренировок</h2>
+            <p class="section-subtitle">Выберите группу по возрасту и уровню подготовки</p>
+
+            <div style="overflow-x: auto;">
+                <table class="schedule-table">
+                    <thead>
+                        <tr><th>Группа</th><th>Дни</th><th>Время</th><th>Тренер</th><th>Зал</th><th>Уровень</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>Дети 7–10 лет</strong></td><td>Пн, Ср, Пт</td><td>16:00 – 17:30</td><td>Петрова А.В.</td><td>Зал №2</td><td><span class="tag">Начинающие</span></td></tr>
+                        <tr><td><strong>Дети 11–14 лет</strong></td><td>Пн, Ср, Пт</td><td>17:45 – 19:15</td><td>Иванов С.П.</td><td>Зал №1</td><td><span class="tag">Средний</span></td></tr>
+                        <tr><td><strong>Подготовительная</strong></td><td>Вт, Чт</td><td>16:00 – 17:30</td><td>Смирнов Д.А.</td><td>Зал №3</td><td><span class="tag">Начинающие</span></td></tr>
+                        <tr><td><strong>Юноши 15–17 лет</strong></td><td>Вт, Чт, Сб</td><td>17:30 – 19:30</td><td>Иванов С.П.</td><td>Зал №1</td><td><span class="tag">Продвинутый</span></td></tr>
+                        <tr><td><strong>Девушки 15–17 лет</strong></td><td>Пн, Ср, Сб</td><td>18:00 – 20:00</td><td>Петрова А.В.</td><td>Зал №2</td><td><span class="tag">Продвинутый</span></td></tr>
+                        <tr><td><strong>Взрослые любители</strong></td><td>Вт, Чт</td><td>19:30 – 21:30</td><td>Смирнов Д.А.</td><td>Зал №1</td><td><span class="tag">Любой</span></td></tr>
+                        <tr><td><strong>Взрослые (игровая)</strong></td><td>Пт, Сб</td><td>19:00 – 21:30</td><td>Иванов С.П.</td><td>Зал №1</td><td><span class="tag">Средний+</span></td></tr>
+                        <tr><td><strong>Индивидуальные</strong></td><td colspan="2">По договоренности</td><td>Любой тренер</td><td>Любой зал</td><td><span class="tag">Любой</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Стоимость занятий</h2>
+            <p class="section-subtitle">Выгодные абонементы и разовые посещения</p>
+            <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+                <div class="card price-card">
+                    <h3>Разовое занятие</h3>
+                    <div class="price-amount">600 ₽</div>
+                    <p>Одна тренировка любой группы</p>
+                </div>
+                <div class="card price-card" style="border-top-color:#E63946">
+                    <h3>Абонемент 8 занятий</h3>
+                    <div class="price-amount" style="color:#E63946">4 000 ₽</div>
+                    <p>Срок — 1 мес, экономия 800 ₽</p>
+                </div>
+                <div class="card price-card" style="border-top-color:#4CAF50">
+                    <h3>Абонемент 12 занятий</h3>
+                    <div class="price-amount" style="color:#4CAF50">5 500 ₽</div>
+                    <p>Срок — 1 мес, экономия 1 700 ₽</p>
+                </div>
+                <div class="card price-card" style="border-top-color:#2196F3">
+                    <h3>Индивидуальное</h3>
+                    <div class="price-amount" style="color:#2196F3">2 000 ₽</div>
+                    <p>1 час с персональным тренером</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== КОНТАКТЫ ======== -->
+    <section id="contacts" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Свяжитесь с нами</h2>
+            <p class="section-subtitle">Запишитесь на пробное занятие или задайте вопрос</p>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Наши контакты</h3>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-text"><h4>Адрес</h4><p>г. Москва, ул. Спортивная, 15<br>Спорткомплекс «Олимпиец»</p></div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📞</div>
+                        <div class="contact-item-text"><h4>Телефон</h4><p>+7 (999) 123-45-67<br>+7 (999) 987-65-43 (WhatsApp)</p></div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">✉️</div>
+                        <div class="contact-item-text"><h4>Email</h4><p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="82ebece4edc2f1f2e3f0f6e3e9aff4edeeeee7fbacf0f7">[email&#160;protected]</a></p></div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">🕐</div>
+                        <div class="contact-item-text"><h4>Часы работы</h4><p>Пн–Сб: 08:00 – 22:00<br>Вс: 10:00 – 18:00</p></div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📱</div>
+                        <div class="contact-item-text"><h4>Соцсети</h4><p>VK: vk.com/spartak_volley<br>Telegram: @spartak_volley</p></div>
+                    </div>
+                </div>
+
+                <div class="form">
+                    <h3 style="margin-bottom:25px;color:#1A1A2E;font-size:1.4rem">Записаться на тренировку</h3>
+                    <form action="#" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Имя *</label>
+                                <input type="text" id="name" name="name" placeholder="Введите имя" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Телефон *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="example@mail.ru">
+                            </div>
+                            <div class="form-group">
+                                <label for="age">Возраст *</label>
+                                <input type="number" id="age" name="age" min="5" max="80" placeholder="Например: 16" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="group">Группа *</label>
+                            <select id="group" name="group" required>
+                                <option value="">Выберите группу</option>
+                                <option value="kids7-10">Дети 7–10 лет</option>
+                                <option value="kids11-14">Дети 11–14 лет</option>
+                                <option value="prep">Подготовительная</option>
+                                <option value="teens-boys">Юноши 15–17 лет</option>
+                                <option value="teens-girls">Девушки 15–17 лет</option>
+                                <option value="adult">Взрослые любители</option>
+                                <option value="game">Взрослые (игровая)</option>
+                                <option value="individual">Индивидуальные</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="experience">Опыт игры</label>
+                            <select id="experience" name="experience">
+                                <option value="none">Нет опыта</option>
+                                <option value="beginner">Начинающий</option>
+                                <option value="intermediate">Средний</option>
+                                <option value="advanced">Продвинутый</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Комментарий</label>
+                            <textarea id="message" name="message" placeholder="О себе, удобное время, вопросы..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="agree" required>
+                                <span>Согласен на обработку персональных данных *</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding-top:0">
+        <div class="map-placeholder">
+            <div class="emoji">🗺️</div>
+            <p style="font-size:1.1rem">Здесь можно вставить карту (Яндекс или Google)</p>
+            <p style="font-size:.9rem;margin-top:8px">г. Москва, ул. Спортивная, 15</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>🏐 СПАРТАК</h4>
+                    <p>Волейбольный клуб для всех возрастов и уровней.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Разделы</h4>
+                    <a href="#home">Главная</a>
+                    <a href="#schedule">Расписание</a>
+                    <a href="#contacts">Контакты</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <p>📍 г. Москва, ул. Спортивная, 15</p>
+                    <p>📞 +7 (999) 123-45-67</p>
+                    <p>✉️ <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="721b1c141d32010213000613195f041d1e1e170b5c0007">[email&#160;protected]</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Волейбольный клуб «СПАРТАК»</p>
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        const burger=document.getElementById('burger');
+        const nav=document.getElementById('nav');
+        burger.addEventListener('click',()=>nav.classList.toggle('open'));
+
+        const sections=document.querySelectorAll('section[id]');
+        const navLinks=document.querySelectorAll('.nav a');
+        window.addEventListener('scroll',()=>{
+            let current='';
+            sections.forEach(section=>{
+                const sectionTop=section.offsetTop;
+                if(scrollY>=sectionTop-200) current=section.getAttribute('id');
+            });
+            navLinks.forEach(link=>{
+                link.classList.remove('active');
+                if(link.getAttribute('href')==='#'+current) link.classList.add('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
